@@ -27,6 +27,8 @@ tokens = HallucinationDetector.score(Observations.load("observations.npz"))
 
 ## 实验与接口迁移
 
+项目代码职责、实验归档和安装测试规范见 [代码组织](docs/CODE_LAYOUT.md)。
+
 多方法比较、消融、验证、评价与结果汇报放在 `experiments/`。数据集流程显式选择方法：
 
 ```bash
